@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molley-boutique - Détail Produit</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Molley-boutique</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html">Produits</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cart.html">Panier <span class="badge bg-secondary" id="cart-count">0</span></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="row" id="product-detail">
+            <!-- Détails du produit seront chargés dynamiquement -->
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Molley-boutique</h5>
+                    <p>Votre boutique en ligne pour des produits de qualité.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>Adresse : Yaoundé-Omnisport, Cameroun</p>
+                    <p>Téléphone : +237 658 48 69 33</p>
+                    <p>Email : molley-boutique@gmail.com</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="products.html" class="text-white">Produits</a></li>
+                        <li><a href="contact.html" class="text-white">Contact</a></li>
+                        <li><a href="cart.html" class="text-white">Panier</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <p class="text-center">&copy; 2026 Molley-boutique. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
